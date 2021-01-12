@@ -2,6 +2,8 @@ here's a quick tutorial how i got room55.asc of *"Leisure Suit Larry 2 - Point a
 
 (since it's made with old AGS, in particular version 2.61, the .exe contains source code of all rooms, which can be extracted automatically with agsutils).
 
+context and download are available in commit message/comments on https://github.com/rofl0r/agsutils/commit/070c94bbbd45fc3df741732d27fb592af9aa40e2
+
 first i extracted the game with agsex, which automates the task and creates a makefile to recreate everything from changed assembly/files when running `make`: `agsex Larry\ 2.exe F O`
 
 then i tried to compile O/room55.asc with ascc, and got this error:
